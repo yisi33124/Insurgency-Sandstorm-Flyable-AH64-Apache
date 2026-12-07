@@ -8,6 +8,8 @@ This mod adds a flyable two-seat **AH-64 Apache** attack helicopter to *Insurgen
 
 To take off, power up the engine by holding **W**, and then thrust upward by holding **Left Shift**. Press **Left Alt** to toggle Auto Hover, or press **F7** to summon the Virtual AI Pilot and jump straight into the Gunner seat.
 
+> **Tip:** It is strongly recommended to **take off manually and climb to a safe altitude before engaging the F7 Virtual AI Pilot** (activating it on the ground or at low altitude carries a crash risk). Once airborne, aim at your target area and press **F9** (or hold **F7**) to lock and update the patrol orbit center.
+
 ## Screenshots
 
 | Pilot Cockpit HUD & Hydra 70 | Gunner TADS White-Hot FLIR (2.0x) |
@@ -47,6 +49,8 @@ To take off, power up the engine by holding **W**, and then thrust upward by hol
 - **F7** *(Tap)*: Summon Virtual AI Pilot (auto-swaps Pilot to Gunner if Gunner seat is empty) / Dismiss AI Pilot (smoothly brakes & hands off to Auto Hover)
 - **F8**: Toggle AI Flight Style (`ORBIT CW` ↔ `EVASIVE`)
 - **F9** *(or Hold **F7** for `0.45 s`)*: Refresh AI orbit anchor to current purple laser aim point
+
+> **Tip:** Take off manually and climb to a safe altitude before engaging **F7** (low-altitude/ground activation carries a crash risk), then press **F9** to lock your patrol orbit center.
 
 ### Weapons, Seats & TADS
 - **Spacebar** *(Pilot)*: Fire Hydra 70 Rockets (2-rocket salvo)
